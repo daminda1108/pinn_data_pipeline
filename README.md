@@ -250,7 +250,7 @@ kandy_pm25_data_pipeline/
 If you use this pipeline, please cite:
 
 ```bibtex
-@software{alahakoon2026pm25pipeline,
+{
   author = {Alahakoon, Daminda},
   title = {PM2.5 Data Pipeline for PINN Transfer Learning},
   year = {2026},
@@ -273,3 +273,4 @@ If you use this pipeline, please cite:
 
 **Last Updated:** 2026-02-07
 **Status:** Production Ready ✅
+
